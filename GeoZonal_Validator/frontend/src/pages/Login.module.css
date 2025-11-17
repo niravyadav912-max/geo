@@ -1,0 +1,112 @@
+/* Modern, responsive login styles */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #eef6fb 0%, #f8fbff 50%, #ffffff 100%);
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(20, 30, 50, 0.08);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(20, 30, 50, 0.12);
+}
+
+.title {
+  margin: 0 0 6px 0;
+  font-size: 1.375rem;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #102a43;
+  text-align: left;
+}
+.subtitle {
+  margin: 0 0 18px 0;
+  color: #486581;
+  font-size: 0.95rem;
+}
+
+.formGroup {
+  display: block;
+  margin-bottom: 12px;
+}
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  color: #627d98;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6eef8;
+  background: #fbfdff;
+  font-size: 0.98rem;
+  color: #102a43;
+  outline: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+.input:focus {
+  border-color: #4c9aff;
+  box-shadow: 0 6px 18px rgba(76, 154, 255, 0.12);
+}
+
+.primaryButton {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #0b74ff 0%, #055edb 100%);
+  color: white;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 8px;
+  box-shadow: 0 6px 18px rgba(11, 116, 255, 0.12);
+}
+.primaryButton:hover {
+  transform: translateY(-1px);
+}
+
+.footerRow {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.smallText {
+  color: #627d98;
+  font-size: 0.9rem;
+}
+.linkButton {
+  background: transparent;
+  border: none;
+  color: #0b74ff;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+    border-radius: 10px;
+  }
+  .title {
+    font-size: 1.125rem;
+  }
+}
